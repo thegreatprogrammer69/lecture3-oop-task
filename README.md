@@ -45,3 +45,5 @@ Aggregation:
 Alex
 Alex
 ```
+
+<img width="371" height="343" alt="image" src="https://github.com/user-attachments/assets/cc88cd23-2d7a-4c02-810e-7fce8c9596a2" />
